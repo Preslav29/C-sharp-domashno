@@ -1,0 +1,14 @@
+C:\Users\106_4\Desktop\Programirane Uprajnenie\Classwork\Domashno 2026 Preslav Kolev\Domashno 2026 Preslav Kolev\bin\Debug\net8.0\Domashno 2026 Preslav Kolev.exe
+C:\Users\106_4\Desktop\Programirane Uprajnenie\Classwork\Domashno 2026 Preslav Kolev\Domashno 2026 Preslav Kolev\bin\Debug\net8.0\Domashno 2026 Preslav Kolev.deps.json
+C:\Users\106_4\Desktop\Programirane Uprajnenie\Classwork\Domashno 2026 Preslav Kolev\Domashno 2026 Preslav Kolev\bin\Debug\net8.0\Domashno 2026 Preslav Kolev.runtimeconfig.json
+C:\Users\106_4\Desktop\Programirane Uprajnenie\Classwork\Domashno 2026 Preslav Kolev\Domashno 2026 Preslav Kolev\bin\Debug\net8.0\Domashno 2026 Preslav Kolev.dll
+C:\Users\106_4\Desktop\Programirane Uprajnenie\Classwork\Domashno 2026 Preslav Kolev\Domashno 2026 Preslav Kolev\bin\Debug\net8.0\Domashno 2026 Preslav Kolev.pdb
+C:\Users\106_4\Desktop\Programirane Uprajnenie\Classwork\Domashno 2026 Preslav Kolev\Domashno 2026 Preslav Kolev\obj\Debug\net8.0\Domashno 2026 Preslav Kolev.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\106_4\Desktop\Programirane Uprajnenie\Classwork\Domashno 2026 Preslav Kolev\Domashno 2026 Preslav Kolev\obj\Debug\net8.0\Domashno 2026 Preslav Kolev.AssemblyInfoInputs.cache
+C:\Users\106_4\Desktop\Programirane Uprajnenie\Classwork\Domashno 2026 Preslav Kolev\Domashno 2026 Preslav Kolev\obj\Debug\net8.0\Domashno 2026 Preslav Kolev.AssemblyInfo.cs
+C:\Users\106_4\Desktop\Programirane Uprajnenie\Classwork\Domashno 2026 Preslav Kolev\Domashno 2026 Preslav Kolev\obj\Debug\net8.0\Domashno 2026 Preslav Kolev.csproj.CoreCompileInputs.cache
+C:\Users\106_4\Desktop\Programirane Uprajnenie\Classwork\Domashno 2026 Preslav Kolev\Domashno 2026 Preslav Kolev\obj\Debug\net8.0\Domashno 2026 Preslav Kolev.dll
+C:\Users\106_4\Desktop\Programirane Uprajnenie\Classwork\Domashno 2026 Preslav Kolev\Domashno 2026 Preslav Kolev\obj\Debug\net8.0\refint\Domashno 2026 Preslav Kolev.dll
+C:\Users\106_4\Desktop\Programirane Uprajnenie\Classwork\Domashno 2026 Preslav Kolev\Domashno 2026 Preslav Kolev\obj\Debug\net8.0\Domashno 2026 Preslav Kolev.pdb
+C:\Users\106_4\Desktop\Programirane Uprajnenie\Classwork\Domashno 2026 Preslav Kolev\Domashno 2026 Preslav Kolev\obj\Debug\net8.0\Domashno 2026 Preslav Kolev.genruntimeconfig.cache
+C:\Users\106_4\Desktop\Programirane Uprajnenie\Classwork\Domashno 2026 Preslav Kolev\Domashno 2026 Preslav Kolev\obj\Debug\net8.0\ref\Domashno 2026 Preslav Kolev.dll

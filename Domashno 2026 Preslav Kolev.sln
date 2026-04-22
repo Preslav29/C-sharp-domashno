@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domashno 2026 Preslav Kolev", "Domashno 2026 Preslav Kolev\Domashno 2026 Preslav Kolev.csproj", "{443DD7FD-71E9-4297-AD2D-45EAF1891077}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "zadacha 2", "zadacha 2\zadacha 2.csproj", "{4FCDDC7D-7146-42D5-9627-C1E8E3808C17}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "zadacha 3", "zadacha 3\zadacha 3.csproj", "{B0077580-D68F-43C5-990F-97532EC8E3DA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{443DD7FD-71E9-4297-AD2D-45EAF1891077}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{443DD7FD-71E9-4297-AD2D-45EAF1891077}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{443DD7FD-71E9-4297-AD2D-45EAF1891077}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{443DD7FD-71E9-4297-AD2D-45EAF1891077}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4FCDDC7D-7146-42D5-9627-C1E8E3808C17}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4FCDDC7D-7146-42D5-9627-C1E8E3808C17}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4FCDDC7D-7146-42D5-9627-C1E8E3808C17}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4FCDDC7D-7146-42D5-9627-C1E8E3808C17}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B0077580-D68F-43C5-990F-97532EC8E3DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B0077580-D68F-43C5-990F-97532EC8E3DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B0077580-D68F-43C5-990F-97532EC8E3DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B0077580-D68F-43C5-990F-97532EC8E3DA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {02D53CCF-734F-4B7C-8B72-595DB85A8C6F}
+	EndGlobalSection
+EndGlobal

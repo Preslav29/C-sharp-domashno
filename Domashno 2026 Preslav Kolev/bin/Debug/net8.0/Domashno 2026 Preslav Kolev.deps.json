@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Domashno 2026 Preslav Kolev/1.0.0": {
+        "runtime": {
+          "Domashno 2026 Preslav Kolev.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Domashno 2026 Preslav Kolev/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
